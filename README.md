@@ -24,7 +24,7 @@ Script mandiri untuk menghapus pesan Anda di seluruh Server (Guilds) dan DM (Dir
 ### 2. Menjalankan Script
 1. Buka tab **Console** di Inspect Element.
 2. Copy seluruh kode dari file `scripts/main.js` di repositori ini.
-3. Ganti bagian `PASTE_TOKEN_HERE` dengan token yang sudah Anda ambil.
+3. Ganti bagian `TOKEN_DISCORD` dengan token yang sudah Anda ambil.
 4. Tekan **Enter** dan biarkan tab tetap terbuka hingga muncul pesan "KONFIRMASI FINAL".
 
 ## 📂 Struktur Repositori
